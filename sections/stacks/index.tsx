@@ -14,7 +14,7 @@ import {
   SiTypescript,
   SiUnity,
 } from "react-icons/si";
-import { FaAws, FaLaravel, FaReact } from "react-icons/fa";
+import { FaAws, FaLaravel, FaReact, FaRobot, FaBrain } from "react-icons/fa";
 import { LiaNode } from "react-icons/lia";
 
 const translation = {
@@ -49,28 +49,48 @@ const Stacks = forwardRef<HTMLDivElement>((props, ref) => {
       icon: <FaAws />,
       description: isEnglish ? "Complete ecosystem" : "Ecossistema completo",
       starIcon: true,
+      featured: true,
     },
     {
       title: "NextJS",
       icon: <SiNextdotjs />,
       description: "Fullstack",
       starIcon: true,
+      featured: true,
     },
     {
       title: "React",
       icon: <FaReact />,
       description: "Front-End",
       starIcon: true,
+      featured: true,
     },
     {
       title: "Typescript",
       icon: <SiTypescript />,
       description: isEnglish ? "Language" : "Linguagem",
+      starIcon: true,
+      featured: true,
     },
     {
       title: "NodeJS",
       icon: <LiaNode />,
       description: "Back-End",
+      starIcon: true,
+      featured: true,
+    },
+    {
+      title: isEnglish ? "AI" : "IA",
+      icon: <FaRobot />,
+      description: isEnglish ? "Graphs · RAG · Agents" : "Grafos · RAG · Agentes",
+      starIcon: true,
+      featured: true,
+    },
+    {
+      title: "Claude & Gemini",
+      icon: <FaBrain />,
+      description: isEnglish ? "LLM · AI · Vision" : "LLM · IA · Visão",
+      starIcon: true,
     },
     {
       title: "NestJS",

@@ -13,7 +13,7 @@ import {
   AboutMeYears,
   AboutMeYearsExplanation,
 } from "./styles";
-import { CloudCog, Rocket, Server, Smartphone } from "lucide-react";
+import { Brain, CloudCog, Rocket, Server, Smartphone } from "lucide-react";
 
 const translations = {
   en: {
@@ -48,6 +48,10 @@ const AboutMe = forwardRef<HTMLDivElement>((props, ref) => {
     {
       title: isEnglish ? "Cloud" : "Cloud",
       icon: <CloudCog />,
+    },
+    {
+      title: isEnglish ? "AI & Agents" : "IA & Agentes",
+      icon: <Brain />,
     },
     {
       title: isEnglish ? "Mobile & Games" : "Mobile & Jogos",

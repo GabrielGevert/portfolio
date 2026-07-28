@@ -53,7 +53,7 @@ import {
 
 const content = {
   pt: {
-    role: "Desenvolvedor Full Stack",
+    role: "Desenvolvedor Full Stack & AI Engineer",
     location: "Curitiba, PR, Brasil",
     print: "Baixar Currículo",
     downloading: "Gerando...",
@@ -61,7 +61,7 @@ const content = {
     pageLabel: "Currículo",
     summaryTitle: "Resumo",
     summary:
-      "Desenvolvedor Full Stack atuando com desenvolvimento de software desde 2020, construindo aplicações de ponta a ponta, do front-end ao back-end. Mantenho produtos próprios em produção, como o Inefavel Academy (1.000+ vendas), e já contribuí em projetos para marcas globais como Coca-Cola. Experiência sólida com React, Next.js, Node.js, TypeScript e todo o ecossistema AWS, além de IA, mobile (Flutter) e games (Unity). Foco em qualidade, boas práticas e colaboração próxima com o time.",
+      "Desenvolvedor Full Stack & AI Engineer atuando com desenvolvimento de software desde 2020, construindo aplicações de ponta a ponta, do front-end ao back-end. Mantenho produtos próprios em produção, como o Inefavel Academy (1.000+ vendas), e já contribuí em projetos para marcas globais como Coca-Cola. Experiência sólida com React, Next.js, Node.js, TypeScript e todo o ecossistema AWS, além de IA (RAG, busca semântica e agentes), mobile (Flutter) e games (Unity). Foco em qualidade, boas práticas e colaboração próxima com o time.",
     experienceTitle: "Experiência profissional",
     projectsTitle: "Projetos",
     achievementsTitle: "Conquistas",
@@ -184,8 +184,12 @@ const content = {
         label: "Cloud & DevOps",
         items: "AWS (Amplify, EC2, S3, RDS, Lambda, ECS, CloudFront, CodePipeline), Google Cloud, Docker",
       },
+      {
+        label: "IA & LLM",
+        items: "RAG, busca semântica, orquestração de agentes, prompt engineering, Claude API, Gemini, vector databases, knowledge graphs",
+      },
       { label: "Mobile & Games", items: "Flutter, Unity" },
-      { label: "Outros", items: "Git, TypeORM, ExtJS, IA (RAG, agentes)" },
+      { label: "Outros", items: "Git, TypeORM, ExtJS" },
     ],
     languages: [
       { name: "Português", level: "Nativo" },
@@ -193,7 +197,7 @@ const content = {
     ],
   },
   en: {
-    role: "Full Stack Developer",
+    role: "Full Stack Developer & AI Engineer",
     location: "Curitiba, PR, Brazil",
     print: "Download CV",
     downloading: "Generating...",
@@ -201,7 +205,7 @@ const content = {
     pageLabel: "CV",
     summaryTitle: "Summary",
     summary:
-      "Full Stack Developer working with software development since 2020, building applications end to end, from front-end to back-end. I run my own products in production, like Inefavel Academy (1,000+ sales), and I've contributed to projects for global brands like Coca-Cola. Solid experience with React, Next.js, Node.js, TypeScript and the full AWS ecosystem, plus AI, mobile (Flutter) and games (Unity). Focused on quality, best practices and close collaboration with the team.",
+      "Full Stack Developer & AI Engineer working with software development since 2020, building applications end to end, from front-end to back-end. I run my own products in production, like Inefavel Academy (1,000+ sales), and I've contributed to projects for global brands like Coca-Cola. Solid experience with React, Next.js, Node.js, TypeScript and the full AWS ecosystem, plus AI (RAG, semantic search and agents), mobile (Flutter) and games (Unity). Focused on quality, best practices and close collaboration with the team.",
     experienceTitle: "Professional experience",
     projectsTitle: "Projects",
     achievementsTitle: "Achievements",
@@ -324,8 +328,12 @@ const content = {
         label: "Cloud & DevOps",
         items: "AWS (Amplify, EC2, S3, RDS, Lambda, ECS, CloudFront, CodePipeline), Google Cloud, Docker",
       },
+      {
+        label: "AI & LLM",
+        items: "RAG, semantic search, agent orchestration, prompt engineering, Claude API, Gemini, vector databases, knowledge graphs",
+      },
       { label: "Mobile & Games", items: "Flutter, Unity" },
-      { label: "Others", items: "Git, TypeORM, ExtJS, AI (RAG, agents)" },
+      { label: "Others", items: "Git, TypeORM, ExtJS" },
     ],
     languages: [
       { name: "Portuguese", level: "Native" },
