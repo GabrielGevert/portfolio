@@ -63,18 +63,18 @@ const makeStyles = (c: Palette) =>
       backgroundColor: c.bg,
       color: c.gray,
       fontFamily: "Satoshi",
-      fontSize: 10,
+      fontSize: 9.5,
       lineHeight: 1.5,
-      paddingVertical: 40,
-      paddingHorizontal: 46,
+      paddingVertical: 32,
+      paddingHorizontal: 40,
     },
-    name: { fontSize: 26, fontWeight: 700, color: c.name, lineHeight: 1.25 },
+    name: { fontSize: 22, fontWeight: 700, color: c.name, lineHeight: 1.25 },
     role: {
-      fontSize: 12,
+      fontSize: 11.5,
       fontWeight: 700,
       color: c.accent,
       marginTop: 2,
-      marginBottom: 12,
+      marginBottom: 8,
       lineHeight: 1.3,
     },
     contactLine: { flexDirection: "row", alignItems: "center", marginBottom: 5 },
@@ -93,7 +93,7 @@ const makeStyles = (c: Palette) =>
     contactLink: { fontSize: 9.5, color: c.accent, textDecoration: "none" },
     section: {
       marginTop: 14,
-      paddingTop: 12,
+      paddingTop: 11,
       borderTopWidth: 1,
       borderTopColor: c.border,
     },
@@ -103,10 +103,10 @@ const makeStyles = (c: Palette) =>
       color: c.accent,
       textTransform: "uppercase",
       letterSpacing: 1,
-      marginBottom: 10,
+      marginBottom: 6,
     },
-    summary: { fontSize: 10, color: c.gray },
-    item: { marginBottom: 12 },
+    summary: { fontSize: 9.5, color: c.gray },
+    item: { marginBottom: 13 },
     itemHead: {
       flexDirection: "row",
       justifyContent: "space-between",
@@ -117,10 +117,10 @@ const makeStyles = (c: Palette) =>
     itemCompany: {
       fontSize: 10,
       color: c.accent,
-      marginTop: 1,
+      marginTop: 3,
       marginBottom: 5,
     },
-    bulletRow: { flexDirection: "row", marginBottom: 2.5 },
+    bulletRow: { flexDirection: "row", marginBottom: 3 },
     bulletDot: { width: 11, color: c.accent },
     bulletText: { flex: 1, color: c.gray },
     skillRow: { flexDirection: "row", marginBottom: 5 },
@@ -219,9 +219,11 @@ interface CvData {
 export const CvDocument = ({
   data,
   theme = "dark",
+  language = "pt-BR",
 }: {
   data: CvData;
   theme?: Theme;
+  language?: string;
 }) => {
   const colors = palettes[theme === "light" ? "light" : "dark"];
   const styles = makeStyles(colors);
@@ -251,7 +253,13 @@ export const CvDocument = ({
   );
 
   return (
-    <Document author="Gabriel Gevert" title="Gabriel Gevert - CV">
+    <Document
+      author="Gabriel Gevert"
+      title="Gabriel Gevert - CV"
+      subject="Full Stack Developer & AI Engineer"
+      keywords="Full Stack Developer, AI Engineer, React, Next.js, Node.js, TypeScript, AWS, RAG, LLM, agents"
+      language={language}
+    >
       <Page size="A4" style={styles.page}>
         <Text style={styles.name}>Gabriel Gevert</Text>
         <Text style={styles.role}>{data.role}</Text>
@@ -301,32 +309,32 @@ export const CvDocument = ({
         </View>
 
         <View style={styles.section}>
-          <Text style={styles.sectionTitle}>{data.summaryTitle}</Text>
+          <Text style={styles.sectionTitle} minPresenceAhead={60}>{data.summaryTitle}</Text>
           <Text style={styles.summary}>{data.summary}</Text>
         </View>
 
         <View style={styles.section}>
-          <Text style={styles.sectionTitle}>{data.experienceTitle}</Text>
+          <Text style={styles.sectionTitle} minPresenceAhead={60}>{data.experienceTitle}</Text>
           {data.experience.map(renderItem)}
         </View>
 
         <View style={styles.section}>
-          <Text style={styles.sectionTitle}>{data.projectsTitle}</Text>
+          <Text style={styles.sectionTitle} minPresenceAhead={60}>{data.projectsTitle}</Text>
           {data.projects.map(renderItem)}
         </View>
 
         <View style={styles.section}>
-          <Text style={styles.sectionTitle}>{data.achievementsTitle}</Text>
+          <Text style={styles.sectionTitle} minPresenceAhead={60}>{data.achievementsTitle}</Text>
           {data.achievements.map(renderItem)}
         </View>
 
         <View style={styles.section}>
-          <Text style={styles.sectionTitle}>{data.educationTitle}</Text>
+          <Text style={styles.sectionTitle} minPresenceAhead={60}>{data.educationTitle}</Text>
           {data.education.map(renderItem)}
         </View>
 
         <View style={styles.section}>
-          <Text style={styles.sectionTitle}>{data.skillsTitle}</Text>
+          <Text style={styles.sectionTitle} minPresenceAhead={60}>{data.skillsTitle}</Text>
           {data.skills.map((group) => (
             <View key={group.label} style={styles.skillRow} wrap={false}>
               <Text style={styles.skillLabel}>{group.label}</Text>
@@ -336,7 +344,7 @@ export const CvDocument = ({
         </View>
 
         <View style={styles.section}>
-          <Text style={styles.sectionTitle}>{data.languagesTitle}</Text>
+          <Text style={styles.sectionTitle} minPresenceAhead={60}>{data.languagesTitle}</Text>
           {data.languages.map((lang) => (
             <View key={lang.name} style={styles.skillRow} wrap={false}>
               <Text style={styles.skillLabel}>{lang.name}</Text>

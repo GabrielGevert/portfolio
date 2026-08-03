@@ -61,7 +61,7 @@ const content = {
     pageLabel: "Currículo",
     summaryTitle: "Resumo",
     summary:
-      "Desenvolvedor Full Stack & AI Engineer atuando com desenvolvimento de software desde 2020, construindo aplicações de ponta a ponta, do front-end ao back-end. Mantenho produtos próprios em produção, como o Inefavel Academy (1.000+ vendas), e já contribuí em projetos para marcas globais como Coca-Cola. Experiência sólida com React, Next.js, Node.js, TypeScript e todo o ecossistema AWS, além de IA (RAG, busca semântica e agentes), mobile (Flutter) e games (Unity). Foco em qualidade, boas práticas e colaboração próxima com o time.",
+      "Desenvolvedor Full Stack & AI Engineer atuando com desenvolvimento de software desde 2020, construindo aplicações de ponta a ponta, do front-end ao back-end. Mantenho produtos próprios em produção, como o Protocolo Academy (1.000+ vendas), e já contribuí em projetos para marcas globais como Coca-Cola. Experiência sólida com React, Next.js, Node.js, TypeScript e todo o ecossistema AWS, além de IA (RAG, busca semântica e agentes), mobile (Flutter) e games (Unity). Foco em qualidade, boas práticas e colaboração próxima com o time.",
     experienceTitle: "Experiência profissional",
     projectsTitle: "Projetos",
     achievementsTitle: "Conquistas",
@@ -76,8 +76,7 @@ const content = {
         period: "Fev 2026 - Atual",
         bullets: [
           "Plataforma de IA para marketing: orquestração de agentes de IA e base de conhecimento com RAG e busca semântica (Neo4j).",
-          "Processamento de vídeos e criação de artes e templates com IMG.LY.",
-          "Integrações com diversas APIs de redes sociais e com modelos de IA (Claude e Gemini).",
+          "Integrações com APIs de redes sociais e modelos de IA (Claude e Gemini); processamento de vídeos e artes com IMG.LY.",
           "Backend Node.js no Google Cloud Run, com Redis e camadas de segurança (rate limiting, CAPTCHA, JWT).",
         ],
       },
@@ -86,11 +85,9 @@ const content = {
         company: "Form&Fun Studio",
         period: "Fev 2025 - Atual",
         bullets: [
-          "Estúdio de tecnologia criativa que combina design, tecnologia e narrativa para experiências imersivas em web, AR/VR, games e web3.",
-          "Desenvolvimento e manutenção de aplicações full stack com React, Node.js, Python, TypeScript e AWS Amplify.",
+          "Desenvolvimento full stack de experiências imersivas (web, AR/VR, games e web3) com React, Node.js, Python, TypeScript e AWS Amplify.",
           "Atuação em todo o fluxo AWS (EC2, S3, RDS, Lambda, ECS, CloudFront, CodePipeline) para integração e entrega contínua.",
-          "Concepção e implementação de jogos e experiências interativas (WebGL, engines de games, real-time).",
-          "Projetos entregues para clientes globais como Coca-Cola e McKinsey, entre outras marcas de relevância mundial.",
+          "Projetos entregues para clientes globais como Coca-Cola e McKinsey, incluindo jogos e experiências interativas (WebGL, real-time).",
         ],
       },
       {
@@ -98,8 +95,7 @@ const content = {
         company: "L8 Group",
         period: "Set 2024 - Atual",
         bullets: [
-          "Desenvolvimento de soluções tecnológicas avançadas em projetos de alta relevância.",
-          "Suporte e manutenção de aplicações full stack com React, Node.js, Docker, TypeScript, PostgreSQL, TypeORM e Laravel.",
+          "Desenvolvimento e manutenção de aplicações full stack com React, Node.js, TypeScript, PostgreSQL, TypeORM, Docker e Laravel.",
           "Criação e evolução de aplicações web sob medida, com foco em performance e escalabilidade.",
         ],
       },
@@ -108,8 +104,7 @@ const content = {
         company: "Signotech",
         period: "Jun 2024 - Ago 2024",
         bullets: [
-          "Desenvolvimento de aplicações de e-commerce com React.js e Node.js.",
-          "Manutenção e criação de soluções full stack com JavaScript, PHP, Next.js e Laravel.",
+          "Desenvolvimento de aplicações de e-commerce e soluções full stack com React.js, Node.js, Next.js, JavaScript, PHP e Laravel.",
         ],
       },
       {
@@ -117,16 +112,15 @@ const content = {
         company: "ISOCRM",
         period: "Dez 2021 - Jun 2023",
         bullets: [
-          "Correção de bugs e implementação de novas funcionalidades em sistemas CRM vendidos em módulos.",
-          "Trabalho com ExtJS, Python e SQL.",
+          "Correção de bugs e implementação de novas funcionalidades em sistemas CRM modulares, com ExtJS, Python e SQL.",
         ],
       },
     ],
     projects: [
       {
-        role: "Inefavel Academy",
-        company: "Produto próprio · inefavelacademy.com",
-        link: "https://www.inefavelacademy.com",
+        role: "Protocolo Academy",
+        company: "Produto próprio · protocoloacademy.com",
+        link: "https://www.protocoloacademy.com",
         period: "Produção",
         bullets: [
           "Plataforma de cursos e coaching com mais de 1.000 vendas, construída de ponta a ponta em arquitetura serverless na AWS (Amplify Gen 2, 70+ funções Lambda, AppSync, DynamoDB, Cognito).",
@@ -140,8 +134,7 @@ const content = {
         link: "https://www.guaxilolcoach.com",
         period: "Produção",
         bullets: [
-          "Plataforma de coaching de League of Legends com agendamento de aulas e pagamentos via Asaas (PIX e parcelamento com idempotência).",
-          "Roleta de Campeões em canvas com mais de 170 campeões carregados da API da Riot, com mecânicas de win streak e revive.",
+          "Plataforma de coaching de League of Legends com agendamento de aulas, pagamentos via Asaas (PIX e parcelamento com idempotência) e Roleta de Campeões em canvas com 170+ campeões da API da Riot.",
         ],
       },
     ],
@@ -155,15 +148,9 @@ const content = {
     ],
     education: [
       {
-        role: "Sistemas de Informação",
+        role: "Bacharelado em Sistemas de Informação",
         company: "PUCPR",
         period: "2020 - 2025",
-        bullets: ["Bacharelado concluído."],
-      },
-      {
-        role: "Inglês",
-        company: "Talken English School",
-        period: "B2+",
         bullets: [],
       },
     ],
@@ -174,7 +161,7 @@ const content = {
       },
       {
         label: "Back-end",
-        items: "Node.js, NestJS, Laravel, Python, PHP, SQL",
+        items: "Node.js, NestJS, TypeORM, Laravel, Python, PHP, SQL",
       },
       {
         label: "Banco de dados",
@@ -182,14 +169,13 @@ const content = {
       },
       {
         label: "Cloud & DevOps",
-        items: "AWS (Amplify, EC2, S3, RDS, Lambda, ECS, CloudFront, CodePipeline), Google Cloud, Docker",
+        items: "AWS (Amplify, EC2, S3, RDS, Lambda, ECS, CloudFront, CodePipeline), Google Cloud, Docker, Git",
       },
       {
         label: "IA & LLM",
         items: "RAG, busca semântica, orquestração de agentes, prompt engineering, Claude API, Gemini, vector databases, knowledge graphs",
       },
       { label: "Mobile & Games", items: "Flutter, Unity" },
-      { label: "Outros", items: "Git, TypeORM, ExtJS" },
     ],
     languages: [
       { name: "Português", level: "Nativo" },
@@ -205,7 +191,7 @@ const content = {
     pageLabel: "CV",
     summaryTitle: "Summary",
     summary:
-      "Full Stack Developer & AI Engineer working with software development since 2020, building applications end to end, from front-end to back-end. I run my own products in production, like Inefavel Academy (1,000+ sales), and I've contributed to projects for global brands like Coca-Cola. Solid experience with React, Next.js, Node.js, TypeScript and the full AWS ecosystem, plus AI (RAG, semantic search and agents), mobile (Flutter) and games (Unity). Focused on quality, best practices and close collaboration with the team.",
+      "Full Stack Developer & AI Engineer working with software development since 2020, building applications end to end, from front-end to back-end. I run my own products in production, like Protocolo Academy (1,000+ sales), and I've contributed to projects for global brands like Coca-Cola. Solid experience with React, Next.js, Node.js, TypeScript and the full AWS ecosystem, plus AI (RAG, semantic search and agents), mobile (Flutter) and games (Unity). Focused on quality, best practices and close collaboration with the team.",
     experienceTitle: "Professional experience",
     projectsTitle: "Projects",
     achievementsTitle: "Achievements",
@@ -220,8 +206,7 @@ const content = {
         period: "Feb 2026 - Present",
         bullets: [
           "AI marketing platform: AI agent orchestration and a knowledge base with RAG and semantic search (Neo4j).",
-          "Video processing, and image and template creation with IMG.LY.",
-          "Integrations with multiple social media APIs and with AI models (Claude and Gemini).",
+          "Integrations with social media APIs and AI models (Claude and Gemini); video processing and asset creation with IMG.LY.",
           "Node.js backend on Google Cloud Run, with Redis and security layers (rate limiting, CAPTCHA, JWT).",
         ],
       },
@@ -230,11 +215,9 @@ const content = {
         company: "Form&Fun Studio",
         period: "Feb 2025 - Present",
         bullets: [
-          "Creative tech studio combining design, technology and storytelling for immersive web, AR/VR, games and web3 experiences.",
-          "Development and maintenance of full stack applications with React, Node.js, Python, TypeScript and AWS Amplify.",
+          "Full stack development of immersive experiences (web, AR/VR, games and web3) with React, Node.js, Python, TypeScript and AWS Amplify.",
           "Working across the full AWS stack (EC2, S3, RDS, Lambda, ECS, CloudFront, CodePipeline) for integration and continuous delivery.",
-          "Conception and implementation of games and interactive experiences (WebGL, game engines, real-time).",
-          "Projects delivered for global clients such as Coca-Cola and McKinsey, among other world-renowned brands.",
+          "Projects delivered for global clients such as Coca-Cola and McKinsey, including games and interactive experiences (WebGL, real-time).",
         ],
       },
       {
@@ -242,8 +225,7 @@ const content = {
         company: "L8 Group",
         period: "Sep 2024 - Present",
         bullets: [
-          "Building advanced technological solutions for high-relevance projects.",
-          "Support and maintenance of full stack applications with React, Node.js, Docker, TypeScript, PostgreSQL, TypeORM and Laravel.",
+          "Development and maintenance of full stack applications with React, Node.js, TypeScript, PostgreSQL, TypeORM, Docker and Laravel.",
           "Creating and evolving tailored web applications focused on performance and scalability.",
         ],
       },
@@ -252,8 +234,7 @@ const content = {
         company: "Signotech",
         period: "Jun 2024 - Aug 2024",
         bullets: [
-          "Development of e-commerce applications with React.js and Node.js.",
-          "Maintenance and creation of full stack solutions with JavaScript, PHP, Next.js and Laravel.",
+          "Development of e-commerce applications and full stack solutions with React.js, Node.js, Next.js, JavaScript, PHP and Laravel.",
         ],
       },
       {
@@ -261,16 +242,15 @@ const content = {
         company: "ISOCRM",
         period: "Dec 2021 - Jun 2023",
         bullets: [
-          "Bug fixing and implementation of new features in modular CRM systems.",
-          "Worked with ExtJS, Python and SQL.",
+          "Bug fixing and implementation of new features in modular CRM systems, working with ExtJS, Python and SQL.",
         ],
       },
     ],
     projects: [
       {
-        role: "Inefavel Academy",
-        company: "Own product · inefavelacademy.com",
-        link: "https://www.inefavelacademy.com",
+        role: "Protocolo Academy",
+        company: "Own product · protocoloacademy.com",
+        link: "https://www.protocoloacademy.com",
         period: "Production",
         bullets: [
           "Courses and coaching platform with 1,000+ sales, built end to end on a serverless AWS architecture (Amplify Gen 2, 70+ Lambda functions, AppSync, DynamoDB, Cognito).",
@@ -284,8 +264,7 @@ const content = {
         link: "https://www.guaxilolcoach.com",
         period: "Production",
         bullets: [
-          "League of Legends coaching platform with class scheduling and Asaas payments (PIX and installments with idempotency).",
-          "Champions Roulette built on canvas, loading 170+ champions from Riot's API, with win streak and revive mechanics.",
+          "League of Legends coaching platform with class scheduling, Asaas payments (PIX and installments with idempotency) and a canvas Champions Roulette loading 170+ champions from Riot's API.",
         ],
       },
     ],
@@ -299,15 +278,9 @@ const content = {
     ],
     education: [
       {
-        role: "Information Systems",
+        role: "Bachelor's degree in Information Systems",
         company: "PUCPR",
         period: "2020 - 2025",
-        bullets: ["Bachelor's degree completed."],
-      },
-      {
-        role: "English",
-        company: "Talken English School",
-        period: "B2+",
         bullets: [],
       },
     ],
@@ -318,7 +291,7 @@ const content = {
       },
       {
         label: "Back-end",
-        items: "Node.js, NestJS, Laravel, Python, PHP, SQL",
+        items: "Node.js, NestJS, TypeORM, Laravel, Python, PHP, SQL",
       },
       {
         label: "Databases",
@@ -326,14 +299,13 @@ const content = {
       },
       {
         label: "Cloud & DevOps",
-        items: "AWS (Amplify, EC2, S3, RDS, Lambda, ECS, CloudFront, CodePipeline), Google Cloud, Docker",
+        items: "AWS (Amplify, EC2, S3, RDS, Lambda, ECS, CloudFront, CodePipeline), Google Cloud, Docker, Git",
       },
       {
         label: "AI & LLM",
         items: "RAG, semantic search, agent orchestration, prompt engineering, Claude API, Gemini, vector databases, knowledge graphs",
       },
       { label: "Mobile & Games", items: "Flutter, Unity" },
-      { label: "Others", items: "Git, TypeORM, ExtJS" },
     ],
     languages: [
       { name: "Portuguese", level: "Native" },
@@ -363,6 +335,7 @@ export default function CvPage() {
         React.createElement(CvDocument, {
           data: { ...data, linkedinUrl: getLinkedinUrl(isEnglish) },
           theme,
+          language: isEnglish ? "en" : "pt-BR",
         }) as React.ReactElement<DocumentProps>
       ).toBlob();
       const url = URL.createObjectURL(blob);
