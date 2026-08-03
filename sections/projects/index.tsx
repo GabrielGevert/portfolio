@@ -40,12 +40,12 @@ const Projects = forwardRef<HTMLDivElement>((props, ref) => {
       tags: ["Next.js", "AWS Amplify", "Riot API"],
     },
     {
-      img: "/inefavel.png",
-      title: "Inefavel Academy",
+      img: "/protocolo.png",
+      title: "Protocolo Academy",
       description: isEnglish
         ? "League of Legends courses and coaching platform running in production. Serverless backend with 70+ Lambdas and 26 tables: two payment gateways (Stripe and Asaas, with installments scheduled via EventBridge), class scheduling with automatic rescheduling, signed video URLs on Cloudflare Stream and field-level authorization."
         : "Plataforma de cursos e coaching de League of Legends em produção. Backend serverless com 70+ Lambdas e 26 tabelas: dois gateways de pagamento (Stripe e Asaas, com parcelamento agendado via EventBridge), agendamento de aulas com reagendamento automático, vídeos com URLs assinadas no Cloudflare Stream e autorização a nível de campo.",
-      site: "https://www.inefavelacademy.com",
+      site: "https://www.protocoloacademy.com",
       bgColor: "#000000",
       tags: [
         "AWS Amplify",

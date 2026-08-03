@@ -23,7 +23,7 @@ Full Stack & Cloud Developer based in Curitiba, Brazil, building software end to
 - 🎓 Bachelor's degree in Information Systems at **PUCPR**
 - ☁️ **AWS Amplify specialist**: Lambda, AppSync, DynamoDB, Cognito, S3, EventBridge, CloudFormation, CloudFront
 - 🌎 Contributed to projects for global brands like **Coca-Cola** and **McKinsey**, plus high impact national projects such as a body worn camera platform for Rio de Janeiro's police force
-- 🚀 Two of my own products live in production: **Inefavel Academy** and **Coach Guaxi**
+- 🚀 Two of my own products live in production: **Protocolo Academy** and **Coach Guaxi**
 - 💬 Portuguese (native) and English (intermediate, conversational: comfortable discussing topics I know well)
 
 ---
@@ -40,10 +40,10 @@ Full Stack & Cloud Developer based in Curitiba, Brazil, building software end to
 
 > Built and maintained by me, end to end, and serving real users today.
 
-#### ⭐ [Inefavel Academy](https://www.inefavelacademy.com) · my flagship project
+#### ⭐ [Protocolo Academy](https://www.protocoloacademy.com) · my flagship project
 
 <p align="center">
-  <a href="https://www.inefavelacademy.com"><img src="https://gabrielgevert.github.io/portfolio/inefavel.png" width="540" alt="Inefavel Academy" /></a>
+  <a href="https://www.protocoloacademy.com"><img src="https://gabrielgevert.github.io/portfolio/protocolo.png" width="540" alt="Protocolo Academy" /></a>
 </p>
 
 League of Legends courses and coaching platform running in production with **1,000+ sales**, built end to end on **AWS Amplify (Gen 2)** with a serverless architecture of **70+ Lambda functions**. Robustness is the whole point here:
