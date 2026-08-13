@@ -28,16 +28,16 @@ import useWindowSize from "@/utils/window-size";
 
 const translations = {
   en: {
-    badge: "Fullstack Developer & AI Engineer",
+    badge: "Next.js · React · Node.js · Agentic AI · AWS",
     presentation: "Hello, I'm",
-    text: "Fullstack Developer & AI Engineer building complete solutions, from the front-end to the back-end. I'm comfortable across every layer of a product, and AWS is among my specialties. I also work with AI, agents, RAG, and LLMs.",
+    text: "Full-Stack Software Engineer building complete web applications, from the front-end to the back-end. I'm comfortable across every layer of a product; Next.js, React and Node.js are my core stack, and Agentic AI and AWS are among my specialties.",
     project: "Projects",
     cv: "View CV",
   },
   pt: {
-    badge: "Desenvolvedor Fullstack & AI Engineer",
+    badge: "Next.js · React · Node.js · IA Agêntica · AWS",
     presentation: "Olá, eu sou",
-    text: "Desenvolvedor Fullstack & AI Engineer que constrói soluções completas, do front-end ao back-end. Me viro bem em qualquer camada de um produto, e a AWS está entre minhas especialidades. Também trabalho com IA, agentes, RAG e LLMs.",
+    text: "Engenheiro de Software Full-Stack que constrói aplicações web completas, do front-end ao back-end. Me viro bem em qualquer camada de um produto; Next.js, React e Node.js são minha stack principal, e IA Agêntica e AWS estão entre minhas especialidades.",
     project: "Projetos",
     cv: "Ver CV",
   },

@@ -113,10 +113,10 @@ export const StarWrap = styled.div`
   height: 32px;
   right: 0.5rem;
   top: 0.5rem;
-  color: var(--tints_star);
+  color: var(--tints_primary_light);
 
   > svg {
-    fill: var(--tints_star);
+    fill: var(--tints_primary_light);
   }
 
   @media ${device.mobileL} {

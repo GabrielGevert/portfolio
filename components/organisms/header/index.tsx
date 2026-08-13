@@ -91,19 +91,19 @@ const Header = () => {
           {theme === "dark" ? <Sun /> : <Moon />}
         </ThemeToggle>
         <HeaderTranslate onClick={toggleLanguage}>
-          <FlagOption $active={!isEnglish}>
+          <FlagOption $active={isEnglish}>
             <Image
-              src={`${basePath}/brazil_flag.png`}
-              alt="Português"
+              src={`${basePath}/usa_flag.png`}
+              alt="English"
               width={30}
               height={30}
               unoptimized
             />
           </FlagOption>
-          <FlagOption $active={isEnglish}>
+          <FlagOption $active={!isEnglish}>
             <Image
-              src={`${basePath}/usa_flag.png`}
-              alt="English"
+              src={`${basePath}/brazil_flag.png`}
+              alt="Português"
               width={30}
               height={30}
               unoptimized
