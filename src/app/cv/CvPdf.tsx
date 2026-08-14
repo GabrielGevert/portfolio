@@ -82,6 +82,7 @@ const makeStyles = (c: Palette) =>
       flexDirection: "row",
       flexWrap: "wrap",
       alignItems: "center",
+      marginBottom: -3.5,
     },
     contactItem: {
       flexDirection: "row",
@@ -92,7 +93,7 @@ const makeStyles = (c: Palette) =>
     contactText: { fontSize: 9.5, color: c.gray },
     contactLink: { fontSize: 9.5, color: c.accent, textDecoration: "none" },
     section: {
-      marginTop: 14,
+      marginTop: 11,
       paddingTop: 11,
       borderTopWidth: 1,
       borderTopColor: c.border,
@@ -107,6 +108,8 @@ const makeStyles = (c: Palette) =>
     },
     summary: { fontSize: 9.5, color: c.gray },
     item: { marginBottom: 13 },
+    noBottom: { marginBottom: 0 },
+    lastInSection: { marginBottom: -2 },
     itemHead: {
       flexDirection: "row",
       justifyContent: "space-between",
@@ -229,8 +232,12 @@ export const CvDocument = ({
   const styles = makeStyles(colors);
   const icons = makeIcons(colors.accent);
 
-  const renderItem = (item: CvItem) => (
-    <View style={styles.item} wrap={false} key={`${item.company}-${item.period}`}>
+  const renderItem = (item: CvItem, index: number, list: CvItem[]) => (
+    <View
+      style={[styles.item, index === list.length - 1 ? styles.lastInSection : {}]}
+      wrap={false}
+      key={`${item.company}-${item.period}`}
+    >
       <View style={styles.itemHead}>
         {item.link ? (
           <Link style={styles.itemRole} src={item.link}>
@@ -241,10 +248,23 @@ export const CvDocument = ({
         )}
         <Text style={styles.itemPeriod}>{item.period}</Text>
       </View>
-      <Text style={styles.itemCompany}>{item.company}</Text>
+      <Text
+        style={[
+          styles.itemCompany,
+          item.bullets.length === 0 ? styles.noBottom : {},
+        ]}
+      >
+        {item.company}
+      </Text>
       {item.bullets.length > 0 &&
-        item.bullets.map((bullet, index) => (
-          <View key={index} style={styles.bulletRow}>
+        item.bullets.map((bullet, bulletIndex) => (
+          <View
+            key={bulletIndex}
+            style={[
+              styles.bulletRow,
+              bulletIndex === item.bullets.length - 1 ? styles.noBottom : {},
+            ]}
+          >
             <Text style={styles.bulletDot}>•</Text>
             <Text style={styles.bulletText}>{bullet}</Text>
           </View>
@@ -256,8 +276,8 @@ export const CvDocument = ({
     <Document
       author="Gabriel Gevert"
       title="Gabriel Gevert - CV"
-      subject="Full Stack Developer & AI Engineer"
-      keywords="Full Stack Developer, AI Engineer, React, Next.js, Node.js, TypeScript, AWS, RAG, LLM, agents"
+      subject="Full-Stack Software Engineer | Next.js, React, Node.js, Agentic AI & AWS"
+      keywords="Full-Stack Software Engineer, Next.js, React, Node.js, TypeScript, Agentic AI, AI agents, RAG, AWS, serverless"
       language={language}
     >
       <Page size="A4" style={styles.page}>
@@ -285,7 +305,7 @@ export const CvDocument = ({
           <View style={styles.contactItem}>
             {icons.linkedin}
             <Link style={styles.contactLink} src={data.linkedinUrl}>
-              in/gabrielgevert
+              in/gabriel-gevert
             </Link>
           </View>
           <View style={styles.contactItem}>
@@ -310,7 +330,7 @@ export const CvDocument = ({
 
         <View style={styles.section}>
           <Text style={styles.sectionTitle} minPresenceAhead={60}>{data.summaryTitle}</Text>
-          <Text style={styles.summary}>{data.summary}</Text>
+          <Text style={[styles.summary, styles.lastInSection]}>{data.summary}</Text>
         </View>
 
         <View style={styles.section}>
@@ -335,8 +355,15 @@ export const CvDocument = ({
 
         <View style={styles.section}>
           <Text style={styles.sectionTitle} minPresenceAhead={60}>{data.skillsTitle}</Text>
-          {data.skills.map((group) => (
-            <View key={group.label} style={styles.skillRow} wrap={false}>
+          {data.skills.map((group, index) => (
+            <View
+              key={group.label}
+              style={[
+                styles.skillRow,
+                index === data.skills.length - 1 ? styles.lastInSection : {},
+              ]}
+              wrap={false}
+            >
               <Text style={styles.skillLabel}>{group.label}</Text>
               <Text style={styles.skillItems}>{group.items}</Text>
             </View>
@@ -345,8 +372,15 @@ export const CvDocument = ({
 
         <View style={styles.section}>
           <Text style={styles.sectionTitle} minPresenceAhead={60}>{data.languagesTitle}</Text>
-          {data.languages.map((lang) => (
-            <View key={lang.name} style={styles.skillRow} wrap={false}>
+          {data.languages.map((lang, index) => (
+            <View
+              key={lang.name}
+              style={[
+                styles.skillRow,
+                index === data.languages.length - 1 ? styles.lastInSection : {},
+              ]}
+              wrap={false}
+            >
               <Text style={styles.skillLabel}>{lang.name}</Text>
               <Text style={styles.skillItems}>{lang.level}</Text>
             </View>

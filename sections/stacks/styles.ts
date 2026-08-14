@@ -36,7 +36,7 @@ export const StacksText = styled.p`
 
 export const StacksCardsWrap = styled.div`
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(4, 1fr);
   gap: 20px;
   width: 90%;
 
@@ -49,4 +49,33 @@ export const StacksCardsWrap = styled.div`
     gap: 14px;
     width: 100%;
   }
+`;
+
+export const OtherTechTitle = styled.span`
+  margin-top: 2rem;
+  font-size: 0.95rem;
+  color: var(--neutrals_gray);
+  width: fit-content;
+`;
+
+export const OtherTechWrap = styled.div`
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  width: 90%;
+
+  @media ${device.tablet} {
+    justify-content: center;
+    width: 100%;
+  }
+`;
+
+export const OtherTechChip = styled.span`
+  font-size: 0.85rem;
+  color: var(--neutrals_gray);
+  border: 1px solid var(--neutrals_gray);
+  border-radius: 999px;
+  padding: 4px 14px;
+  opacity: 0.75;
+  white-space: nowrap;
 `;

@@ -3,32 +3,49 @@ import { Container, StacksCard } from "@/components";
 import React, { forwardRef, useRef } from "react";
 import { useLanguage } from "@/utils/LanguageContext";
 import { useReveal } from "@/utils/use-reveal";
-import { StacksCardsWrap, StacksContainer, StacksText, StacksTitle } from "./styles";
 import {
-  SiAwsamplify,
-  SiDocker,
-  SiFlutter,
-  SiNestjs,
-  SiNextdotjs,
-  SiPython,
-  SiTypescript,
-  SiUnity,
-} from "react-icons/si";
-import { FaAws, FaLaravel, FaReact, FaRobot, FaBrain } from "react-icons/fa";
+  OtherTechChip,
+  OtherTechTitle,
+  OtherTechWrap,
+  StacksCardsWrap,
+  StacksContainer,
+  StacksText,
+  StacksTitle,
+} from "./styles";
+import { SiNextdotjs, SiTypescript } from "react-icons/si";
+import { FaAws, FaReact, FaRobot, FaBrain } from "react-icons/fa";
 import { LiaNode } from "react-icons/lia";
 
 const translation = {
   en: {
     title: "My main Stacks:",
-    text: "The technologies I work with day to day, from the front-end to the back-end.",
+    text: "The stack I specialize in and use every day to ship products.",
     specialty: "Specialty",
+    otherTitle: "Technologies I have also worked with:",
   },
   pt: {
     title: "Minhas principais Stacks:",
-    text: "As tecnologias com que trabalho no dia a dia, do front-end ao back-end.",
+    text: "A stack em que sou especialista e uso todos os dias para entregar produtos.",
     specialty: "Especialidade",
+    otherTitle: "Tecnologias com as quais também já trabalhei:",
   },
 };
+
+const otherTechs = [
+  "AWS Amplify",
+  "NestJS",
+  "Laravel",
+  "Python",
+  "PHP",
+  "Docker",
+  "Google Cloud",
+  "PostgreSQL",
+  "Redis",
+  "Neo4j",
+  "Vue.js",
+  "Flutter",
+  "Unity",
+];
 
 const Stacks = forwardRef<HTMLDivElement>((props, ref) => {
   const { isEnglish } = useLanguage();
@@ -37,20 +54,6 @@ const Stacks = forwardRef<HTMLDivElement>((props, ref) => {
   useReveal(innerRef);
 
   const StacksCardMock = [
-    {
-      title: "AWS Amplify",
-      icon: <SiAwsamplify />,
-      description: "Gen2 · Serverless",
-      starIcon: true,
-      featured: true,
-    },
-    {
-      title: "AWS",
-      icon: <FaAws />,
-      description: isEnglish ? "Complete ecosystem" : "Ecossistema completo",
-      starIcon: true,
-      featured: true,
-    },
     {
       title: "NextJS",
       icon: <SiNextdotjs />,
@@ -66,13 +69,6 @@ const Stacks = forwardRef<HTMLDivElement>((props, ref) => {
       featured: true,
     },
     {
-      title: "Typescript",
-      icon: <SiTypescript />,
-      description: isEnglish ? "Language" : "Linguagem",
-      starIcon: true,
-      featured: true,
-    },
-    {
       title: "NodeJS",
       icon: <LiaNode />,
       description: "Back-End",
@@ -80,9 +76,23 @@ const Stacks = forwardRef<HTMLDivElement>((props, ref) => {
       featured: true,
     },
     {
-      title: isEnglish ? "AI" : "IA",
+      title: isEnglish ? "Agentic AI" : "IA Agêntica",
       icon: <FaRobot />,
-      description: isEnglish ? "Graphs · RAG · Agents" : "Grafos · RAG · Agentes",
+      description: isEnglish ? "Agents · RAG" : "Agentes · RAG",
+      starIcon: true,
+      featured: true,
+    },
+    {
+      title: "AWS",
+      icon: <FaAws />,
+      description: isEnglish ? "Complete ecosystem" : "Ecossistema completo",
+      starIcon: true,
+      featured: true,
+    },
+    {
+      title: "Typescript",
+      icon: <SiTypescript />,
+      description: isEnglish ? "Language" : "Linguagem",
       starIcon: true,
       featured: true,
     },
@@ -91,36 +101,7 @@ const Stacks = forwardRef<HTMLDivElement>((props, ref) => {
       icon: <FaBrain />,
       description: isEnglish ? "LLM · AI · Vision" : "LLM · IA · Visão",
       starIcon: true,
-    },
-    {
-      title: "NestJS",
-      icon: <SiNestjs />,
-      description: "Back-End",
-    },
-    {
-      title: "Laravel",
-      icon: <FaLaravel />,
-      description: "Back-End",
-    },
-    {
-      title: "Python",
-      icon: <SiPython />,
-      description: isEnglish ? "AI · Back-End" : "IA · Back-End",
-    },
-    {
-      title: "Docker",
-      icon: <SiDocker />,
-      description: "DevOps",
-    },
-    {
-      title: "Flutter",
-      icon: <SiFlutter />,
-      description: "Mobile",
-    },
-    {
-      title: "Unity",
-      icon: <SiUnity />,
-      description: isEnglish ? "Games · C#" : "Jogos · C#",
+      featured: true,
     },
   ];
 
@@ -142,6 +123,12 @@ const Stacks = forwardRef<HTMLDivElement>((props, ref) => {
             />
           ))}
         </StacksCardsWrap>
+        <OtherTechTitle>{translation[currentLanguage].otherTitle}</OtherTechTitle>
+        <OtherTechWrap>
+          {otherTechs.map((tech) => (
+            <OtherTechChip key={tech}>{tech}</OtherTechChip>
+          ))}
+        </OtherTechWrap>
       </StacksContainer>
     </Container>
   );

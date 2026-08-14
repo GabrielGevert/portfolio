@@ -53,7 +53,7 @@ import {
 
 const content = {
   pt: {
-    role: "Desenvolvedor Full Stack & AI Engineer",
+    role: "Engenheiro de Software Full-Stack | Next.js, React, Node.js, IA Agêntica & AWS",
     location: "Curitiba, PR, Brasil",
     print: "Baixar Currículo",
     downloading: "Gerando...",
@@ -61,7 +61,7 @@ const content = {
     pageLabel: "Currículo",
     summaryTitle: "Resumo",
     summary:
-      "Desenvolvedor Full Stack & AI Engineer atuando com desenvolvimento de software desde 2020, construindo aplicações de ponta a ponta, do front-end ao back-end. Mantenho produtos próprios em produção, como o Protocolo Academy (1.000+ vendas), e já contribuí em projetos para marcas globais como Coca-Cola. Experiência sólida com React, Next.js, Node.js, TypeScript e todo o ecossistema AWS, além de IA (RAG, busca semântica e agentes), mobile (Flutter) e games (Unity). Foco em qualidade, boas práticas e colaboração próxima com o time.",
+      "Engenheiro de Software Full-Stack construindo aplicações web completas desde 2020, do front-end ao back-end. Next.js, React e Node.js são minha stack principal, com IA Agêntica (agentes, RAG e busca semântica) e AWS entre minhas especialidades. Mantenho produtos próprios em produção, como o Protocolo Academy (1.000+ vendas), e já entreguei projetos para marcas globais como Coca-Cola, com campanha premiada com Ouro no Cannes Lions, e McKinsey. Foco em qualidade, boas práticas e colaboração próxima com o time.",
     experienceTitle: "Experiência profissional",
     projectsTitle: "Projetos",
     achievementsTitle: "Conquistas",
@@ -71,32 +71,32 @@ const content = {
     present: "Atual",
     experience: [
       {
-        role: "Desenvolvedor Full Stack",
+        role: "Engenheiro de Software Full-Stack",
         company: "SAMPI",
         period: "Fev 2026 - Atual",
         bullets: [
-          "Plataforma de IA para marketing: orquestração de agentes de IA e base de conhecimento com RAG e busca semântica (Neo4j).",
-          "Integrações com APIs de redes sociais e modelos de IA (Claude e Gemini); processamento de vídeos e artes com IMG.LY.",
-          "Backend Node.js no Google Cloud Run, com Redis e camadas de segurança (rate limiting, CAPTCHA, JWT).",
+          "Construí integrações de publicação: TikTok do zero (OAuth, regras de publicação e renovação de token), YouTube de ponta a ponta e carrosséis no LinkedIn, além de ajustes em Instagram, Facebook, X e WordPress. Node.js e Express no Google Cloud Run.",
+          "Criei um bot de IA no WhatsApp que gera criativos com a identidade da marca no chat (WhatsApp Flows, brand kit como base de conhecimento, Claude e Gemini) e o pipeline de vídeo com transcrição Whisper, editor de legendas e queima via FFmpeg.",
+          "Construí do zero toda a camada de métricas e analytics e a transformei em um motor de insights com IA: adapters para mais de 7 plataformas, agregação Cypher no Neo4j, dashboards em React e agentes usando RAG sobre o grafo de conhecimento.",
         ],
       },
       {
-        role: "Desenvolvedor Full-Stack & Game Developer",
+        role: "Engenheiro de Software Full-Stack & Game Developer",
         company: "Form&Fun Studio",
         period: "Fev 2025 - Atual",
         bullets: [
-          "Desenvolvimento full stack de experiências imersivas (web, AR/VR, games e web3) com React, Node.js, Python, TypeScript e AWS Amplify.",
-          "Atuação em todo o fluxo AWS (EC2, S3, RDS, Lambda, ECS, CloudFront, CodePipeline) para integração e entrega contínua.",
-          "Projetos entregues para clientes globais como Coca-Cola e McKinsey, incluindo jogos e experiências interativas (WebGL, real-time).",
+          "Desenvolvi os primeiros protótipos jogáveis e a API de abstração em TypeScript do web game Chicken Scream da Coca-Cola, parte de uma campanha premiada com Ouro no Cannes Lions 2026.",
+          "Fui responsável por toda a camada de rede e voz em tempo real do Marv, assistente de IA construído para a McKinsey: ElevenLabs via WebSocket, AWS Transcribe streaming para wake word, Cognito e AppSync. A arquitetura V3 reduziu a latência de resposta de 10 a 15 segundos para praticamente tempo real.",
+          "Autor único do motor de templates e animação do SwipeBio (React 19, TypeScript, GSAP) e entregas web e cloud para grandes ativações de marca: dashboard em Next.js 15 com AWS Amplify Gen2 e Cognito, telão 4K em React e jogos em Unity.",
         ],
       },
       {
-        role: "Desenvolvedor Full Stack",
+        role: "Engenheiro de Software Full-Stack",
         company: "L8 Group",
         period: "Set 2024 - Atual",
         bullets: [
-          "Desenvolvimento e manutenção de aplicações full stack com React, Node.js, TypeScript, PostgreSQL, TypeORM, Docker e Laravel.",
-          "Criação e evolução de aplicações web sob medida, com foco em performance e escalabilidade.",
+          "Desenvolvo funcionalidades centrais da plataforma de gestão de evidências em vídeo de câmeras corporais usada pela Polícia Militar do Rio de Janeiro (PMERJ): busca avançada com GPS e indexação por data, reprodução multi-câmera sincronizada e a camada de segurança e auditoria (logs de acesso, motivo de login e permissões).",
+          "Construí o módulo de transferência gerenciada de arquivos com SFTPGo em uma plataforma de gestão de contratos, e mantenho aplicações full stack com React, Node.js, TypeScript, TypeORM, PostgreSQL, Laravel e Docker.",
         ],
       },
       {
@@ -157,25 +157,25 @@ const content = {
     skills: [
       {
         label: "Front-end",
-        items: "React, Next.js, TypeScript, JavaScript, Vue.js, HTML, CSS",
+        items: "Next.js, React, TypeScript, JavaScript, HTML, CSS",
       },
       {
         label: "Back-end",
-        items: "Node.js, NestJS, TypeORM, Laravel, Python, PHP, SQL",
+        items: "Node.js, Express, NestJS, TypeORM, Laravel, Python, PHP, SQL",
+      },
+      {
+        label: "IA Agêntica",
+        items: "Agentes de IA, RAG, busca semântica, knowledge graphs, Claude API, Gemini, prompt engineering",
+      },
+      {
+        label: "Cloud & DevOps",
+        items: "AWS (Amplify Gen2, Lambda, AppSync, DynamoDB, Cognito, S3, CloudFront), Google Cloud, Docker, CI/CD, Git",
       },
       {
         label: "Banco de dados",
         items: "DynamoDB, PostgreSQL, Redis, Neo4j",
       },
-      {
-        label: "Cloud & DevOps",
-        items: "AWS (Amplify, EC2, S3, RDS, Lambda, ECS, CloudFront, CodePipeline), Google Cloud, Docker, Git",
-      },
-      {
-        label: "IA & LLM",
-        items: "RAG, busca semântica, orquestração de agentes, prompt engineering, Claude API, Gemini, vector databases, knowledge graphs",
-      },
-      { label: "Mobile & Games", items: "Flutter, Unity" },
+      { label: "Também trabalhei com", items: "Vue.js, Flutter, Unity" },
     ],
     languages: [
       { name: "Português", level: "Nativo" },
@@ -183,7 +183,7 @@ const content = {
     ],
   },
   en: {
-    role: "Full Stack Developer & AI Engineer",
+    role: "Full-Stack Software Engineer | Next.js, React, Node.js, Agentic AI & AWS",
     location: "Curitiba, PR, Brazil",
     print: "Download CV",
     downloading: "Generating...",
@@ -191,7 +191,7 @@ const content = {
     pageLabel: "CV",
     summaryTitle: "Summary",
     summary:
-      "Full Stack Developer & AI Engineer working with software development since 2020, building applications end to end, from front-end to back-end. I run my own products in production, like Protocolo Academy (1,000+ sales), and I've contributed to projects for global brands like Coca-Cola. Solid experience with React, Next.js, Node.js, TypeScript and the full AWS ecosystem, plus AI (RAG, semantic search and agents), mobile (Flutter) and games (Unity). Focused on quality, best practices and close collaboration with the team.",
+      "Full-Stack Software Engineer building complete web applications since 2020, from the front-end to the back-end. Next.js, React and Node.js are my core stack, with Agentic AI (agents, RAG and semantic search) and AWS among my specialties. I run my own products in production, like Protocolo Academy (1,000+ sales), and I have delivered projects for global brands such as Coca-Cola, with a campaign awarded Gold at Cannes Lions, and McKinsey. Focused on quality, best practices and close collaboration with the team.",
     experienceTitle: "Professional experience",
     projectsTitle: "Projects",
     achievementsTitle: "Achievements",
@@ -201,32 +201,32 @@ const content = {
     present: "Present",
     experience: [
       {
-        role: "Full Stack Developer",
+        role: "Full-Stack Software Engineer",
         company: "SAMPI",
         period: "Feb 2026 - Present",
         bullets: [
-          "AI marketing platform: AI agent orchestration and a knowledge base with RAG and semantic search (Neo4j).",
-          "Integrations with social media APIs and AI models (Claude and Gemini); video processing and asset creation with IMG.LY.",
-          "Node.js backend on Google Cloud Run, with Redis and security layers (rate limiting, CAPTCHA, JWT).",
+          "Built the platform's publishing integrations: TikTok from scratch (OAuth, publishing rules and token renewal), YouTube end to end and LinkedIn carousels, plus improvements across Instagram, Facebook, X and WordPress. Node.js and Express on Google Cloud Run.",
+          "Created a WhatsApp AI bot that generates on-brand creatives in chat (WhatsApp Flows, brand kit as knowledge base, Claude and Gemini) and the video pipeline with Whisper transcription, caption editor and FFmpeg burn-in.",
+          "Built the entire metrics and analytics layer from scratch and turned it into an AI insights engine: adapters for 7+ platforms, Cypher aggregation in Neo4j, React dashboards and AI agents using RAG over the knowledge graph.",
         ],
       },
       {
-        role: "Full-Stack & Game Developer",
+        role: "Full-Stack Software Engineer & Game Developer",
         company: "Form&Fun Studio",
         period: "Feb 2025 - Present",
         bullets: [
-          "Full stack development of immersive experiences (web, AR/VR, games and web3) with React, Node.js, Python, TypeScript and AWS Amplify.",
-          "Working across the full AWS stack (EC2, S3, RDS, Lambda, ECS, CloudFront, CodePipeline) for integration and continuous delivery.",
-          "Projects delivered for global clients such as Coca-Cola and McKinsey, including games and interactive experiences (WebGL, real-time).",
+          "Developed the first playable prototypes and the TypeScript abstraction API of Coca-Cola's Chicken Scream web game, part of a campaign awarded Gold at Cannes Lions 2026.",
+          "Engineered the complete real-time networking and voice layer of Marv, an AI assistant built for McKinsey: ElevenLabs over WebSocket, AWS Transcribe streaming for wake-word detection, Cognito and AppSync. The V3 architecture cut response latency from 10-15 seconds to near real-time.",
+          "Sole author of the template and motion engine behind SwipeBio (React 19, TypeScript, GSAP), plus web and cloud delivery for large brand activations: a Next.js 15 dashboard on AWS Amplify Gen2 with Cognito, a 4K big-screen display in React and Unity games.",
         ],
       },
       {
-        role: "Full Stack Developer",
+        role: "Full-Stack Software Engineer",
         company: "L8 Group",
         period: "Sep 2024 - Present",
         bullets: [
-          "Development and maintenance of full stack applications with React, Node.js, TypeScript, PostgreSQL, TypeORM, Docker and Laravel.",
-          "Creating and evolving tailored web applications focused on performance and scalability.",
+          "Develop core features for the body-camera video evidence platform used by the Rio de Janeiro State Military Police (PMERJ): advanced search with GPS and date indexing, synchronized multi-camera playback, and the security and audit layer (access logs, login reason and permissions).",
+          "Built the SFTPGo managed file transfer module in a contract management platform, and maintain full stack applications with React, Node.js, TypeScript, TypeORM, PostgreSQL, Laravel and Docker.",
         ],
       },
       {
@@ -287,25 +287,25 @@ const content = {
     skills: [
       {
         label: "Front-end",
-        items: "React, Next.js, TypeScript, JavaScript, Vue.js, HTML, CSS",
+        items: "Next.js, React, TypeScript, JavaScript, HTML, CSS",
       },
       {
         label: "Back-end",
-        items: "Node.js, NestJS, TypeORM, Laravel, Python, PHP, SQL",
+        items: "Node.js, Express, NestJS, TypeORM, Laravel, Python, PHP, SQL",
+      },
+      {
+        label: "Agentic AI",
+        items: "AI agents, RAG, semantic search, knowledge graphs, Claude API, Gemini, prompt engineering",
+      },
+      {
+        label: "Cloud & DevOps",
+        items: "AWS (Amplify Gen2, Lambda, AppSync, DynamoDB, Cognito, S3, CloudFront), Google Cloud, Docker, CI/CD, Git",
       },
       {
         label: "Databases",
         items: "DynamoDB, PostgreSQL, Redis, Neo4j",
       },
-      {
-        label: "Cloud & DevOps",
-        items: "AWS (Amplify, EC2, S3, RDS, Lambda, ECS, CloudFront, CodePipeline), Google Cloud, Docker, Git",
-      },
-      {
-        label: "AI & LLM",
-        items: "RAG, semantic search, agent orchestration, prompt engineering, Claude API, Gemini, vector databases, knowledge graphs",
-      },
-      { label: "Mobile & Games", items: "Flutter, Unity" },
+      { label: "Also worked with", items: "Vue.js, Flutter, Unity" },
     ],
     languages: [
       { name: "Portuguese", level: "Native" },
@@ -412,7 +412,7 @@ export default function CvPage() {
               rel="noopener noreferrer"
             >
               <Linkedin />
-              in/gabrielgevert
+              in/gabriel-gevert
             </CvContact>
             <CvContact
               href="https://github.com/GabrielGevert"

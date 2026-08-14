@@ -22,11 +22,11 @@ const syncLangParam = (isEnglish: boolean) => {
 };
 
 export const LanguageProvider = ({ children }: { children: ReactNode }) => {
-  const [isEnglish, setIsEnglish] = useState(false);
+  const [isEnglish, setIsEnglish] = useState(true);
 
   useEffect(() => {
     const lang = new URLSearchParams(window.location.search).get("lang");
-    if (lang === "en") setIsEnglish(true);
+    if (lang === "pt") setIsEnglish(false);
   }, []);
 
   useEffect(() => {

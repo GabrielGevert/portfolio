@@ -8,12 +8,12 @@ import { ThemeProvider } from "@/utils/ThemeContext";
 const siteOrigin = "https://gabrielgevert.github.io";
 const siteUrl = `${siteOrigin}/portfolio/`;
 const description =
-  "Gabriel Gevert, desenvolvedor Full Stack em Curitiba. Constrói aplicações de ponta a ponta com Next.js, React, Node.js, TypeScript e AWS, e também com Flutter e Unity.";
+  "Gabriel Gevert, Full-Stack Software Engineer specialized in Next.js, React, Node.js, Agentic AI and AWS. Building complete web applications end to end since 2020.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteOrigin),
   title: {
-    default: "Gabriel Gevert | Desenvolvedor Full Stack",
+    default: "Gabriel Gevert | Full-Stack Software Engineer",
     template: "%s | Gabriel Gevert",
   },
   description,
@@ -22,18 +22,20 @@ export const metadata: Metadata = {
   creator: "Gabriel Gevert",
   keywords: [
     "Gabriel Gevert",
-    "desenvolvedor full stack",
+    "full stack software engineer",
     "fullstack developer",
     "Next.js",
     "React",
     "Node.js",
     "TypeScript",
+    "Agentic AI",
+    "AI agents",
+    "RAG",
     "AWS",
-    "Google Cloud",
-    "Flutter",
-    "Unity",
+    "serverless",
     "portfolio",
     "Curitiba",
+    "Brazil",
   ],
   alternates: {
     canonical: siteUrl,
@@ -54,23 +56,24 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: "website",
-    locale: "pt_BR",
+    locale: "en_US",
+    alternateLocale: "pt_BR",
     url: siteUrl,
     siteName: "Gabriel Gevert",
-    title: "Gabriel Gevert | Desenvolvedor Full Stack",
+    title: "Gabriel Gevert | Full-Stack Software Engineer",
     description,
     images: [
       {
         url: "/portfolio/og-image.png",
         width: 1200,
         height: 630,
-        alt: "Gabriel Gevert - Desenvolvedor Full Stack",
+        alt: "Gabriel Gevert - Full-Stack Software Engineer",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Gabriel Gevert | Desenvolvedor Full Stack",
+    title: "Gabriel Gevert | Full-Stack Software Engineer",
     description,
     images: ["/portfolio/og-image.png"],
   },
@@ -82,7 +85,7 @@ const personJsonLd = {
   name: "Gabriel Gevert",
   url: siteUrl,
   image: `${siteUrl}me.png`,
-  jobTitle: "Desenvolvedor Full Stack",
+  jobTitle: "Full-Stack Software Engineer",
   worksFor: [
     { "@type": "Organization", name: "SAMPI" },
     { "@type": "Organization", name: "Form&Fun Studio" },
@@ -95,7 +98,7 @@ const personJsonLd = {
     addressCountry: "BR",
   },
   sameAs: [
-    "https://www.linkedin.com/in/gabrielgevert/",
+    "https://www.linkedin.com/in/gabriel-gevert/",
     "https://github.com/gabrielgevert",
   ],
   knowsAbout: [
@@ -103,11 +106,10 @@ const personJsonLd = {
     "React",
     "Node.js",
     "TypeScript",
+    "Agentic AI",
+    "RAG",
     "AWS",
-    "Google Cloud",
-    "Flutter",
-    "Unity",
-    "Inteligência Artificial",
+    "Serverless Architecture",
   ],
 };
 
@@ -117,7 +119,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="pt-BR" suppressHydrationWarning>
+    <html lang="en" suppressHydrationWarning>
       <head>
         <link
           rel="preload"

@@ -30,30 +30,30 @@ const translation = {
     cv: "View full CV",
     items: [
       {
-        role: "Full Stack Developer",
+        role: "Full-Stack Software Engineer",
         company: "SAMPI",
         period: "Feb 2026 - Present",
         current: true,
         description:
-          "AI marketing platform: AI agents, a knowledge base with RAG and semantic search (Neo4j), video processing, image and template creation with IMG.LY, and integrations with multiple social media APIs. Node.js backend on Google Cloud Run with Redis, security layers (rate limiting, CAPTCHA, JWT) and Claude/Gemini integrations.",
-        tags: ["Node.js", "Google Cloud", "Neo4j", "RAG", "IMG.LY", "IA"],
+          "AI marketing platform where brands create, publish and measure content with AI agents. I built social publishing integrations (TikTok from scratch, YouTube end to end, LinkedIn carousels), an end-to-end WhatsApp AI bot that creates on-brand creatives in chat, a video pipeline with Whisper transcription and FFmpeg caption burn-in, and the entire metrics and analytics layer, turned into an AI insights engine where agents use RAG over a Neo4j knowledge graph to tell brands what works, where and why. Node.js and React on Google Cloud Run.",
+        tags: ["Node.js", "React", "Google Cloud", "Neo4j", "RAG", "AI Agents"],
       },
       {
-        role: "Full-Stack & Game Developer",
+        role: "Full-Stack Software Engineer & Game Developer",
         company: "Form&Fun Studio",
         period: "Feb 2025 - Present",
         current: true,
         description:
-          "Creative tech studio that combines design, technology and storytelling to deliver immersive experiences across web, AR/VR, games and web3. I lead the development and maintenance of full stack applications (React, Node.js, Python, TypeScript, AWS Amplify) and build interactive games and experiences (WebGL, game engines, real-time), working across the full AWS stack (EC2, S3, RDS, Lambda, ECS, CloudFront, CodePipeline). I have delivered projects for global clients such as Coca-Cola and McKinsey, among other world-renowned brands, including Chicken Screams for Coke (Coca-Cola), awarded Gold at Cannes Lions 2026 (Social & Creator Lions).",
-        tags: ["React", "Node.js", "AWS", "WebGL", "AR/VR", "Cannes Lions 🏆"],
+          "Creative technology studio building interactive experiences for global brands like Coca-Cola and McKinsey. I developed the first playable prototypes and the TypeScript voice-scoring API of Coca-Cola's Chicken Scream web game, part of a campaign awarded Gold at Cannes Lions 2026; I was the sole author of the template and motion engine behind SwipeBio (React 19, GSAP); I engineered the real-time voice layer of Marv, an AI assistant built for McKinsey (ElevenLabs, AWS Transcribe streaming), cutting response latency from 10-15 seconds to near real-time; and I shipped web, cloud and game software for large brand activations on AWS.",
+        tags: ["React", "TypeScript", "Node.js", "AWS", "AI", "Cannes Lions 🏆"],
       },
       {
-        role: "Full Stack Developer",
+        role: "Full-Stack Software Engineer",
         company: "L8 Group",
         period: "Sep 2024 - Present",
         current: true,
         description:
-          "I contribute to high-innovation, high-relevance projects, building advanced and impactful solutions. I provide continuous support and maintenance for full stack applications using React, Node.js, Docker, TypeScript, PostgreSQL, TypeORM and Laravel, creating and evolving tailored web applications focused on high performance and scalability.",
+          "I develop core features for the body-camera video evidence platform used by the Rio de Janeiro State Military Police (PMERJ): advanced video search with GPS and date indexing, synchronized multi-camera playback, and the platform's security and audit layer. I also built the SFTPGo managed file transfer module in a contract management platform, and I support full stack applications with React, Node.js, TypeScript, TypeORM, PostgreSQL, Laravel and Docker.",
         tags: ["React", "Node.js", "TypeScript", "Docker", "PostgreSQL", "Laravel"],
       },
     ],
@@ -65,30 +65,30 @@ const translation = {
     cv: "Ver currículo completo",
     items: [
       {
-        role: "Desenvolvedor Full Stack",
+        role: "Engenheiro de Software Full-Stack",
         company: "SAMPI",
         period: "Fev 2026 - Atual",
         current: true,
         description:
-          "Plataforma de IA para marketing: agentes de IA, base de conhecimento com RAG e busca semântica (Neo4j), processamento de vídeos, criação de artes e templates com IMG.LY e integrações com diversas APIs de redes sociais. Backend Node.js no Google Cloud Run, com Redis, camadas de segurança (rate limiting, CAPTCHA, JWT) e integrações com Claude e Gemini.",
-        tags: ["Node.js", "Google Cloud", "Neo4j", "RAG", "IMG.LY", "IA"],
+          "Plataforma de marketing com IA onde marcas criam, publicam e medem conteúdo com agentes de IA. Construí integrações de publicação (TikTok do zero, YouTube de ponta a ponta, carrosséis no LinkedIn), um bot de IA no WhatsApp que cria criativos com a identidade da marca no chat, o pipeline de vídeo com transcrição Whisper e legendas via FFmpeg, e toda a camada de métricas e analytics, transformada em um motor de insights onde agentes usam RAG sobre um grafo de conhecimento no Neo4j para dizer à marca o que funciona, onde e por quê. Node.js e React no Google Cloud Run.",
+        tags: ["Node.js", "React", "Google Cloud", "Neo4j", "RAG", "Agentes de IA"],
       },
       {
-        role: "Desenvolvedor Full-Stack & Game Developer",
+        role: "Engenheiro de Software Full-Stack & Game Developer",
         company: "Form&Fun Studio",
         period: "Fev 2025 - Atual",
         current: true,
         description:
-          "Estúdio de tecnologia criativa que combina design, tecnologia e narrativa para entregar experiências imersivas em web, AR/VR, games e web3. À frente do desenvolvimento e manutenção de aplicações full stack (React, Node.js, Python, TypeScript, AWS Amplify) e da concepção de jogos e experiências interativas (WebGL, engines de games, real-time), atuando em todo o fluxo AWS (EC2, S3, RDS, Lambda, ECS, CloudFront, CodePipeline). Já entreguei projetos para clientes globais como Coca-Cola e McKinsey, entre outras marcas de relevância mundial, incluindo o Chicken Screams for Coke (Coca-Cola), premiado com Ouro no Cannes Lions 2026 (Social & Creator Lions).",
-        tags: ["React", "Node.js", "AWS", "WebGL", "AR/VR", "Cannes Lions 🏆"],
+          "Estúdio de tecnologia criativa que constrói experiências interativas para marcas globais como Coca-Cola e McKinsey. Desenvolvi os primeiros protótipos jogáveis e a API de pontuação por voz em TypeScript do web game Chicken Scream da Coca-Cola, parte de uma campanha premiada com Ouro no Cannes Lions 2026; fui autor único do motor de templates e animação do SwipeBio (React 19, GSAP); fui responsável pela camada de voz em tempo real do Marv, assistente de IA construído para a McKinsey (ElevenLabs, AWS Transcribe streaming), reduzindo a latência de resposta de 10 a 15 segundos para praticamente tempo real; e entreguei software web, cloud e de jogos para grandes ativações de marca na AWS.",
+        tags: ["React", "TypeScript", "Node.js", "AWS", "IA", "Cannes Lions 🏆"],
       },
       {
-        role: "Desenvolvedor Full Stack",
+        role: "Engenheiro de Software Full-Stack",
         company: "L8 Group",
         period: "Set 2024 - Atual",
         current: true,
         description:
-          "Contribuo em projetos de alta inovação e relevância, desenvolvendo soluções tecnológicas avançadas e impactantes. Dou suporte contínuo e manutenção a aplicações full stack com React, Node.js, Docker, TypeScript, PostgreSQL, TypeORM e Laravel, criando e evoluindo aplicações web sob medida para necessidades diversas, com foco em alta performance e escalabilidade.",
+          "Desenvolvo funcionalidades centrais da plataforma de gestão de evidências em vídeo de câmeras corporais usada pela Polícia Militar do Estado do Rio de Janeiro (PMERJ): busca avançada de vídeos com GPS e indexação por data, reprodução multi-câmera sincronizada e a camada de segurança e auditoria da plataforma. Também construí o módulo de transferência gerenciada de arquivos com SFTPGo em uma plataforma de gestão de contratos, e dou suporte a aplicações full stack com React, Node.js, TypeScript, TypeORM, PostgreSQL, Laravel e Docker.",
         tags: ["React", "Node.js", "TypeScript", "Docker", "PostgreSQL", "Laravel"],
       },
     ],
